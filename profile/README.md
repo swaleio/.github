@@ -2,18 +2,20 @@
 
 Some workflows outgrow the machines that made them. Swale runs them on large and specialized compute — any code, any container, compute chosen per task, zero infrastructure effort.
 
-[Website](https://swale.io) · [Docs](https://docs.swale.io) · [Hub](https://hub.swale.io) · [Get started](https://docs.swale.io/getting-started)
+[Website](https://swale.io) · [Docs](https://docs.swale.io) · [Hub](https://hub.swale.io) · [Blog](https://swale.io/blog)
+
+## Get started
+
+The [Getting started](https://docs.swale.io/getting-started) guide takes you from a new account to your first workflow run, one step at a time.
 
 ## Repositories
 
-| Repository | What it holds |
-| --- | --- |
-| [swale-cli](https://github.com/swaleio/swale-cli) | The `swale` command line interface: create and run workflows, and manage projects, task definitions and secrets from a terminal |
-| [setup-swale](https://github.com/swaleio/setup-swale) | A GitHub Action that installs the Swale CLI |
-| [homebrew-tap](https://github.com/swaleio/homebrew-tap) | The Homebrew tap that installs the Swale CLI on macOS and Linux |
-| [task-definitions](https://github.com/swaleio/task-definitions) | The catalog of task definitions, the reusable building blocks a workflow chains together |
-| [examples](https://github.com/swaleio/examples) | Ready-to-run example workflows |
-| [skills](https://github.com/swaleio/skills) | Agent Skills that help an AI coding assistant work with Swale |
+- [swale-cli](https://github.com/swaleio/swale-cli): the `swale` command line interface, for creating and running workflows and managing projects, task definitions and secrets from a terminal
+- [setup-swale](https://github.com/swaleio/setup-swale): a GitHub Action that installs the Swale CLI
+- [homebrew-tap](https://github.com/swaleio/homebrew-tap): the Homebrew tap that installs the Swale CLI on macOS and Linux
+- [task-definitions](https://github.com/swaleio/task-definitions): the catalog of task definitions, the reusable building blocks a workflow chains together
+- [examples](https://github.com/swaleio/examples): ready-to-run example workflows
+- [skills](https://github.com/swaleio/skills): Agent Skills that help an AI coding assistant work with Swale
 
 ## Follow Swale
 
