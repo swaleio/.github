@@ -2,7 +2,7 @@
 
 ## Welcome to Swale!
 
-Swale runs your workflows on large and specialized compute, with deduplicated storage built in and no infrastructure to manage. Compute is chosen per task, and a task can run any code in any container, so there is nothing to rewrite.
+Swale runs workflows of containers on large and specialized compute, with deduplicated storage built in and no infrastructure to manage. Every task in a run shares one workspace, and a task can run any code in any container, so there is nothing to rewrite.
 
 [Website](https://swale.io) · [Docs](https://docs.swale.io) · [Hub](https://hub.swale.io) · [Blog](https://swale.io/blog)
 
