@@ -10,6 +10,10 @@ Swale runs workflows of containers on large and specialized compute, with dedupl
 
 Follow the [Getting started](https://docs.swale.io/getting-started) guide to set up your account and run your first workflow.
 
+## Questions and feedback
+
+Ask questions and share what you build in [Discussions](https://github.com/orgs/swaleio/discussions). Report a bug or request a feature in [feedback](https://github.com/swaleio/feedback).
+
 ## Repositories
 
 - [swale-cli](https://github.com/swaleio/swale-cli): the `swale` command line interface, for creating and running workflows and managing projects, task definitions and secrets from a terminal
@@ -18,6 +22,7 @@ Follow the [Getting started](https://docs.swale.io/getting-started) guide to set
 - [task-definitions](https://github.com/swaleio/task-definitions): the catalog of task definitions, the reusable steps a workflow is built from
 - [examples](https://github.com/swaleio/examples): ready-to-run example workflows
 - [skills](https://github.com/swaleio/skills): Agent Skills that help an AI coding assistant work with Swale
+- [feedback](https://github.com/swaleio/feedback): bug reports and feature requests for Swale
 
 ## Follow Swale
 
